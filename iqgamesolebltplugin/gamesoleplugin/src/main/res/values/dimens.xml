@@ -1,0 +1,38 @@
+<resources>
+    <!-- Default screen margins, per the Android Design guidelines. -->
+    <dimen name="nav_header_vertical_spacing">16dp</dimen>
+    <dimen name="nav_header_height">160dp</dimen>
+    <!-- Default screen margins, per the Android Design guidelines. -->
+    <dimen name="activity_horizontal_margin">16dp</dimen>
+    <dimen name="activity_vertical_margin">16dp</dimen>
+    <dimen name="activity_middle_margin">8dp</dimen>
+    <dimen name="activity_small_margin">4dp</dimen>
+    <dimen name="activity_very_small_margin">2dp</dimen>
+
+    <dimen name="fab_margin">16dp</dimen>
+    <dimen name="card_view_header_text_size">24sp</dimen>
+    <dimen name="big_text_size">20sp</dimen>
+    <dimen name="small_text_size">16sp</dimen>
+    <dimen name="z_card">1dp</dimen>
+    <dimen name="y_card">1dp</dimen>
+    <dimen name="app_bar_height">100dp</dimen>
+    <dimen name="text_margin">16sp</dimen>
+    <dimen name="text_largest">80sp</dimen>
+    <dimen name="text_larger">40sp</dimen>
+    <dimen name="text_large">32sp</dimen>
+    <dimen name="text_extreme_big">28sp</dimen>
+    <dimen name="text_biggest">24sp</dimen>
+    <dimen name="text_size_22">22sp</dimen>
+    <dimen name="text_big">20sp</dimen>
+    <dimen name="text_normal">18sp</dimen>
+    <dimen name="text_medium">16sp</dimen>
+    <dimen name="text_small">14sp</dimen>
+    <dimen name="text_smaller">13sp</dimen>
+    <dimen name="text_smallest">12sp</dimen>
+    <dimen name="product_description_min_height">50dp</dimen>
+    <dimen name="main_menu_text_size">30sp</dimen>
+
+    <dimen name="standard_activity_vertical_margin">4sp</dimen>
+    <dimen name="standard_activity_horizontal_margin">4sp</dimen>
+
+</resources>

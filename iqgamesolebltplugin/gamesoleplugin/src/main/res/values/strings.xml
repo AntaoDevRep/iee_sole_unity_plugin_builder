@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">GameSolePlugin</string>
+    <string name="show_paired_devices">show paired devices</string>
+    <string name="device_mac">Device MAC</string>
+    <string name="device_name">Device Name</string>
+    <string name="left">L</string>
+    <string name="right">R</string>
+    <string name="choose_insole">Bitte wählen Sie eine Einlegesohle aus</string>
+    <string name="connect">Connect</string>
+    <string name="insole_setting">Sohlen Einstellungen</string>
+    <string name="left_side">links</string>
+    <string name="left_insole_example">Thorsis Insole L\n33:00:88:45:6D:3C</string>
+    <string name="change">ändern</string>
+    <string name="right_side">rechts</string>
+    <string name="right_insole_example">Thorsis Insole R\n33:00:88:45:6D:3C</string>
+    <string name="device_side">side</string>
+
+
+    <string name="ble_not_supported">BLE is not supported</string>
+    <string name="label_data">Data:</string>
+    <string name="label_device_address">Device address:</string>
+    <string name="label_state">State:</string>
+    <string name="no_data">No data</string>
+    <string name="connected">Connected</string>
+    <string name="disconnected">Disconnected</string>
+    <string name="title_devices">BLE Device Scan</string>
+    <string name="error_bluetooth_not_supported">Bluetooth not supported.</string>
+
+    <string name="unknown_device">Unknown device</string>
+    <string name="unknown_service">Unknown service</string>
+    <string name="unknown_characteristic">Unknown characteristic</string>
+
+    <!-- Menu items -->
+    <string name="menu_refresh">Refresh</string>
+    <string name="menu_connect">Connect</string>
+    <string name="menu_disconnect">Disconnect</string>
+    <string name="menu_scan">Scan</string>
+    <string name="menu_stop">Stop</string>
+
+    <string name="available_devices">Verfügbare Ble-Geräte</string>
+    <string name="command_stream">Stream</string>
+    <string name="command_record">Record</string>
+    <string name="command_disconnect">Disconnect</string>
+    <string name="command_connect">Connect</string>
+    <string name="command_shutdown">Shutdown</string>
+    <string name="command_flip">Flip</string>
+</resources>

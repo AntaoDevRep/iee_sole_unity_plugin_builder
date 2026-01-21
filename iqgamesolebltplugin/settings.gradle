@@ -1,0 +1,1 @@
+include ':app', ':gamesoleplugin', ':gaminglibrary-v1.2.0'
